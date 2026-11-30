@@ -292,8 +292,7 @@ UCGA8YV7SZXYsm1D6C_3Ay_g יצחק פוקס
 UCDX7TB9ic1Uwxm2LAJ9zc4A דוד בן ארזה
 UCiurymv3ZRWTqvASSou40wg אבי פודולינסקי
 UC7rnzFrArcuOkmBePGwe7xg אביה שרמן
-# unverified
-UCtEX_HZq6Q8_gZaGN6lHPCA אביעד דרף
+UCuXTYyC0Bj1k0Rd04_6GINA אביעד דרף
 UC58mB22oKffeenrP6NnVIKA אבישי רוזן
 # unverified
 UC5W3ZL1vx2Yx2mswKfS4zVA אברהם דויטש
@@ -353,8 +352,7 @@ UC1Y7eS15PuUMUav9cam9vbA מוישי באדנסקי
 UCdcG3HapBvwhYdJCUJpLsqA מוישי ניילנדר
 UCyBbVktI9smODn2C0qgPOPw מוישי פרסברגר
 UCZgmglzC29i40G3cBx15rPA מנדי גולדברג
-# unverified
-UC5_K1twW46iK3UAzOwmtudQ מנדי טוורסקי
+UCREqfL47no3yYzxok0mK4mw מנדי טוורסקי
 UCMqmsFTYbQfwGD62NmFk_jg מנדי רוט
 UCLt0qBH0nZU8WIuUeT7tdKg מנדי שפירא
 UCcysmcghkk3V7ZNgdy02sdg מנחם מוסקוביץ
