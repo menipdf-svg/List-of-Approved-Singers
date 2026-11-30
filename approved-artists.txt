@@ -7,8 +7,6 @@ UCtzGTGyCz_k0ZXMCZ1u_tkQ יוסי גרין
 UCl80Gv3npsInBbatoVaZgTQ מיכאל שטרייכר
 UCzmYYWtmkSHdh59LcrrfLKw מיכאל שניצלר
 UCKiA1_fMWJjIHuj_5zkxQBA אייזיק האניג
-# unverified
-UCv6dv0glDk2uNnJAs9T4SPA דוד ורדיגר
 UCaVyEkSHaVO95koiBH5QYrQ יידל ורדיגר
 UC0ltk59L9qeEN2YNBeshuLA ישראל ורדיגר
 UCXiIJIaIx3lLxPKf1lJo8CA בן-ציון שנקר
@@ -68,8 +66,6 @@ UC8X43eu20eZXzHoc6IC_fzw עוזיה צדוק
 UCJ9MOj5CuA0gaehrxG5usMw יובל טייב
 UCDE5VulSKvYf4oyZl_odzXg אבי בן ישראל
 UC481fJM_qLHPe5YWQlFpNmA בן סנוף
-# unverified
-UC_gi-PRiu0a71T5UsnPbL1Q יצחק מאיר הלפגוט
 UCpc86zuxJNzfsHI2_h5yhCA ישראל אדלר
 UCLQLGPjSaoEA4fZSiV36Keg חיים אדלר
 UCoyBqWAeokrfs6a_mjwPgog אברימי רוט
@@ -87,8 +83,6 @@ UC0G86THXeKPXlHHjbP1aT4g אהרן רזאל
 UCIs-s_nxV5WKupy0gEGZiXw יונתן רזאל
 UCENpFg4g22Ore8X3TQNkU7Q עדי רן
 UCyZ525681KTQecNIWindCnQ יוסף קרדונר
-# unverified
-UCyHbV_JcYh6o5UhaFoFaYww ישראל דגן
 UCh4NY2jeS945E_Rsco1F1_A אבי פיאמנטה
 UCxZP06_QHa7FJBx_0MmOLzw שוקי סלומון
 UCumudJlU9YoVkQxxaLIBehQ מענדל ראטה
@@ -136,8 +130,6 @@ UCONO6F8Z4bTKkcco2gYU9Dg שלומי מאיר
 UCmOx_Q-pOL0E9X8gahG7VNQ שלומי קצנלבוגן
 UCVGlgleie25Ce2NHpp4pC4w שלמה ברונר
 UCDL3ZI-bidleJqCdmLFgsCw שמוליק קליין
-# unverified
-UCOZt762_5VDXeLaMV09HSYA שרולי ברונכר
 UCv4zIkEX_dhm6E7WSULMowQ שרוליק קלצקין
 UCVQ-263yvbcxhH4baA-Uliw ארי סאמט
 UCvCfWc_qb7OMoGdgCWKbbgQ אריה קונסטלר
@@ -146,12 +138,8 @@ UChFscCECmWXq1DqDMGUWjrw אברומי פלאם
 UCbVZYTtiwt6gWGItXVK8BNw אברומי שטרויס
 UC-xr5bwdJDADQkS_TfDl4mA ברוך שלום בלסופסקי
 UCLCCdAl9xc6sEceb9mKA9zQ חיים בלומנפלד
-# unverified
-UCerjgT7UkddgRTYYUFFuzFw חיים ברוין
 UC4-CSThYr3JDncwWM7qX4ew חיים פוגלמן
 UCnR8tWbKkSaC3B23nUSYaWA חיים מאיר פליגמן
-# unverified
-UCiHUtHF2klasyC-Egl2QYpg חזקי שוורץ
 UCLWG4-F391gt4xJhADyB26g דוד גבאי
 UCiMnyfUnUaX4Uk_UdGCoC0A דוד פרלמן
 UCs2H_ywMnysIENhMMQ9JIiA דוד שטיין
@@ -180,8 +168,6 @@ UCCvkbGgdCz_D5_DDIC8uZhw משה טישלר
 UCFaqeWT7ZBJsdeOvCWvYhfA נחת
 UC1yIx12E1ythWElCzfelgHw נפתלי שניצלר
 UCxd9e_gsagYYbnd1ki29cQQ ניסים בלאק
-# unverified
-UCB8R9z4rq_H5tH10X9rnr5Q שלמה קאופמן
 UCYsDee6axf7o03ktN2GKakw שלמה שמחה
 UCZm_K4g9ywp10gJZIyY5Iaw שמולי רוזנברג
 UCxv2noj8RUBpdEBbglEdIUw שמואל שפירו
@@ -204,8 +190,6 @@ UC_-DGpJTUKG_07a6rBbN_mQ אמיל זריהן
 UCQPunZZX9G934YtB1la1etg אמיר אליהו
 UCa9tR4Dyq-Gv09oBHSPRkAg אסף הרוש
 UC_9V92yN9cMUy6apVPeyNhA אסף שפר
-# unverified
-UCYh1_rvnr49tFWKGa41fVww ארמונד סוסנה
 UCHeU6_BhUJrzrVQ6GwJk1KQ בנימין בוזגלו
 UCZuSuSnRFj4w99qgQDjJh5Q גיל ישראלוב
 UC2gjx2emftcp3knsSs4l5Rg דוד שירו
@@ -255,14 +239,8 @@ UCXWR2cjhJrMsvau5XRKYUGA יעקב למר
 UCLvPcXjtqhme7Htd3SS-S2w יעקב מוצן
 UC_yZAbotV7BnH9EGHXF7pvQ יוסף מלבני
 UCWP1sKdqAMLpJnCc9aCeICg נתנאל הרשטיק
-# unverified
-UCi8oghzrqdhSooUlsYlIR0Q ישראל רנד
 UC0yA-4CYQIc9U6AXpHeBFuw עזי שוורץ
 UCDFgB4GepvQXWyUg0TMJEaw חיים דוד ברסון
-# unverified
-UCt4MEiZzDJRooa2xEJqf5Bg צבי וייס
-# unverified
-UC6G-Va9leskSNvjN1Vw9BNg שלמה גליק
 UCkr37X2t_LkBgV513oAPKmA שי אברמסון
 UC6YcYU-02tJPNbc4B7CvJuA דודו פישר
 UCm3yL7_w-0Tvoimp34n7oyQ זבולון קוורטין
@@ -294,14 +272,10 @@ UCiurymv3ZRWTqvASSou40wg אבי פודולינסקי
 UC7rnzFrArcuOkmBePGwe7xg אביה שרמן
 UCuXTYyC0Bj1k0Rd04_6GINA אביעד דרף
 UC58mB22oKffeenrP6NnVIKA אבישי רוזן
-# unverified
-UC5W3ZL1vx2Yx2mswKfS4zVA אברהם דויטש
 UCaEdDMyZxHBpmBdCBKbswMA אברימי לונגר
 UCEI135WOJxuWV_IbPmDiFug איתי דוד
 UCw4uDtNqzKpA_FyBnbgAQhw אלחנן ענבל
 UCUvK2iGgBTCdqT0XbB13Zzg אליה גבאי
-# unverified
-UCP0meipfO1AbxHOgDIl_CmQ אפרים מרקוביץ
 UCf16FGftCfm1x7dzUYqKIUg אריאל לוי
 UCQl3NLICKPTIcJOm6uGBUTg בני לאופר
 UCcxbP_-vUUUx7tvVkQjClJQ ברוך ויזל
@@ -310,8 +284,6 @@ UC3cVM6NVObEjSOo02Y-K9yA דוד ברגר
 UCQdB_44poAPBj2TckPrbdgw דובי מייזלס
 UCFJw0QmqSScABskb4-ewjGw חיים בר
 UC23eX6d6juE2YT0aa7nL97A יאיר אלייצור
-# unverified
-UCOZ63b_o_27cLEhs7mtxHwQ יאיר בודנר
 UCElLuKniAB_0vsIZrW0qWcQ יאיר גדסי
 UCaVkFfPcjmMP2Wfeto411lQ יאיר לוי
 UCMHPt-0aGCd2-MiEkfqMgQw יאיר שובל
@@ -320,36 +292,22 @@ UCl9LqAGv2Jwwih-1Ry5CTsg יהודה פליישמן
 UCWP0kwVgS8Qk4lOURg2A0_A יהודה שמעה
 UCMyXJtWy98gFHS0WIQdfKmQ יואל וייס
 UCepAsRJJSwk7oJB_bGPKNSw יוחאי בן אב״י
-# unverified
-UCkJIY1PIt6z6BWkYAGmzfMg יונתן פררה
 UCNB-gaSOLs-LZO6pUDbR6eg יונתן שטרן
-# unverified
-UCB0YRE4RdbsBHzDVe3D0JaA יוסי ברגר
 UCLORdFWIU1plUf0mktClIyw יוסי שוורץ
 UC6S1u8CntcznWA72M-4_N8A יוסף חיים בוסקילה
 UCKSpyE84iSpySdwrmub3J3w יוסף נטיב
 UCH4C0PxbBCg8UvVesbalhBg יחיאל ליכטיגר
-# unverified
-UCAfA_BuFuwUn1ZadUK8ab7Q ירמיהו פיחה
-# unverified
-UCLHYB-8HEj6_S27DEaIAifA ישי דנוך
 UCuxjwfBAM2xT-nOxvEyobOg ישי סויסה
 UC3oO-T4sQt6ASgx4AtaCjyQ ישראל גולדרייך
-# unverified
-UCi7ZNvj_niJREuwXAtOKBtg ישראל פרנס
 UC4LXfHVem0dsBLO_uMwpbXw לייבי וידר
 UC0qZfuiF7nvA086L1AqHBew לייבי מושקוביץ
 UCx0L-sCSOCoTr-UPzK2aUeg לייזר ברוק
 UCVJikVxB9iDZwT9thuq8EZQ מאיר בריקמן
 UC-hRT_M1rBgANWExRNu-xlw מאיר חג'בי
-# unverified
-UCadNq4r7iaRK4nW7INdy9yw מבורך אוזן
 UCkreQj6T-x9Rjx1CDrSpIxA מוטי איידנסון
 UCPBD_OONqJcTKba2zRRS6IA מוטי כהן
 UCaiDOYEQghrdrJbpBLDffUQ מוטי עויזר
 UC1Y7eS15PuUMUav9cam9vbA מוישי באדנסקי
-# unverified
-UCdcG3HapBvwhYdJCUJpLsqA מוישי ניילנדר
 UCyBbVktI9smODn2C0qgPOPw מוישי פרסברגר
 UCZgmglzC29i40G3cBx15rPA מנדי גולדברג
 UCREqfL47no3yYzxok0mK4mw מנדי טוורסקי
@@ -359,33 +317,21 @@ UCcysmcghkk3V7ZNgdy02sdg מנחם מוסקוביץ
 UCzQZLXTIqbE6moEZsstMsAg מנחם שוקרון
 UCTzTFGQEDpphm2t9FmWiiDQ מני שטרייכר
 UCV5rPtiI7gWYeo9wZafu3pw משולם זושא
-# unverified
-UC3iMsg42i3fPKS81il0ktLw משה סילבר
-# unverified
-UCP8LKj8mA2LtjRJzPy0fFDg משה שטקל
 UCOo7NGVw7bQ_3Wi3jOms6ig נחמן גולדברג
 UCpjX2YYX9BQanrxIT0R-g9w נתנאל כהן
 UCCFMd180T2RDs2-mmnco1Sg נתנאל כליף
 UCiEByywGvPJk5P-B4R1AVnw נתנאל ששון
 UCJWC2ZEdbwh1J29dKXcuCCQ סנדי דינקל
 UC_5NYe6fCRBbtNA4ret5pcA עמיחי סובר
-# unverified
-UCSXmLSWExQRL5TahZ3R6bTw פיני פולק
 UCnBnN_cinZzQujVBK3AO7uQ צבי זילברשטיין
 UC1QQ-QQ2ldBDAL8vfvsq9Ng צביקי רנד
 UCcOG_fMNvHrLjzJ5dtUX_-w צור דדשי
 UC1N34BE7Lzq0r23taAi6fYg רועי אדהמי
 UCxMz769PTmuF1X8xlJxJ1yg רפאל הלר (רפא׳)
-# unverified
-UCtX0VWYhr5aVBG96gDVNDlw שגיא גבעול
 UCByqSOa8rdSSHMu2qlQsE_w שי ברק
-# unverified
-UCZemNh7uBJXexIj49Q3u9tg שי עזאני
 UCp_HL-p5eT_O9Xs-hDxHZsA שילה אליה
 UC6B8BMKDj5xjS99mrkmggVQ שימי אנגל
 UCqv7BNuVqlbzQdMAVq9krMQ שלום ברנהולץ
-# unverified
-UCrZaOxqHsH_7tBVepQ0bewg שלום שמעון וינברג
 UC99wcBZ0zec1SIwwVzohbfg שלמה אשר
 UC6xuHcDX0rmrUCIwdFW_MRQ שלמה הלשטוק
 UCDtRbkQT0yfEiJSMmDDFDbw שלמה יעקב וועבער
@@ -411,8 +357,6 @@ UC0Zxy4jYh7NHP1u40rGlOMQ אליעזר בוצר
 UCeSMWfae_CB5F9hYsh_ZWkQ אריאל זילבר
 UC4SZDVE1k3Q5_vs24mH3pMg ארז יחיאל
 UCHljlE0hkewJLKwwbRtO2TQ ארז לב ארי
-# unverified
-UCkUgI_ZHNZ76SOVTJ2UcF1g בנימין שטיינברג
 UCDi5-gqbAKcyrIM6SVLWE_Q ברק גרוסברג
 UCOQzAMvNjpxzSPelDEqpLuA גולן אזולאי
 UC6ORm8pxURq7RDSbIan_B7w גיל עקיביוב
@@ -421,8 +365,6 @@ UCWjr5f7WIqjSq-aI3fYEBAQ הלל מאיר
 UCyoi4F5uufOxh9IByNDuo5g זיו יחזקאל
 UCz-bBtoWEJTomruGz0WBpRA יוני גנוט
 UCe8ykMW63oe5r25gVLpwqcw יהונתן ניצן
-# unverified
-UCDaZg9DkqQ3hi7b8Yr1fixw יהונתן חיימוביץ
 UCXulElDqSwhmyWNapboiZNQ ירון בר
 UCOq0EqEpnbkaCRWNi2ZSOVg יובל סלע
 UCfp7mJDBQp2egXglHBBYw7g מאיר בנאי
@@ -431,18 +373,12 @@ UCaVtId9hBfUx9GCofRv7xbA משה כורסיה
 UC1WYOb7lY_-Tshz4THmjFEg משה מינץ
 UCt-sVbJ0wY2Soo84u-iNldA מתניה
 UCAPOMohu2PzaaMdK2DD6vXQ נדב בכר
-# unverified
-UCiGXQyV2DMEFyt1agByOQEA נדב נוה
-# unverified
-UC4i84gDx3Pw4inyyyS7n8gQ נעם יעקובסון
 UCDofzVAFA3Woda7a8HUn7ag נפתלי כלפה
 UCx-fYFlCAJCYU9-s7e4vquw נתי שבקס
 UCTHCEPKAQmdA0fjROFvXp0g נתן גושן
 UCbRfjRte3-LFOtZ459O-Wdw נתנאל אבקסיס
 UCRTsAKawqBNQ-pj7kSkKYRA נתנאל אברהם
 UCjQ8t2QJdjwGR1QAttXerNg עדיאל בראל
-# unverified
-UCPzKxwe-684fW8q1_GMkzAg עוזיאל סבתו
 UCAEHy5PGJKtw0rrNEVIwbFA עופר הלוי
 UCC9qyLIBFldP7rl-deg645Q עופר לוי
 UCk4bgzwOeV4z5dJ2-blM3qA עידו פורטל
@@ -451,10 +387,6 @@ UClYq5oMTzs5LjJrz9rmkYBw עמיחי פלסר
 UC5K4lxcHbumZswaXkcEjdMw עמיר בניון
 UCeeeHGmjpCApetTRNBgP0sA אופיר סלומון
 UCwpMiLnf5NqlUrtU85J8TqA קובי ממן
-# unverified
-UC0DHZ_7jKTZnAxxMMI4kDtw שלום סבג
-# unverified
-UC5HP7wBGRLeD8wpVYTVPD8w ישראל דדון
 UCAm_0qy62BBndIbAj92obpw צבי זלבסקי
 UCZxZbdZxhD5ITQKdxzOHnRw רואי לוי
 UCv5Wp8PArkVtgWaDrQdjIPQ רונן קסלמן
@@ -463,37 +395,23 @@ UCdA1-ZrlMtkqJhBcymMTKdg רז הרטמן
 UCV3NkF9yLrfArHt_7dTw_Uw שלומי אסקל
 UC5j0nS8F2Zz1GmJxb-oRjIw שליו רוקח
 UCDfACGXebZ6w1gtX1ASfEZg שמואל הררי
-# unverified
-UCCDSegwnbJKIsIMQ8s035lQ שמואל לולי גורדון
 UCX44FoNrXs1tMJ6jed5ZlzQ שמוליק פראנק
 UCb2L-0F-w47I4-O1AsEzI6g תומר מתנה
 UCE5c75XTIZzFKh8lwuRsJzw תור רפאל פרמינגר
-# unverified
-UCi3ffd51Xpwe8sXNINHURbQ יוסי צוויג
 UCGaINBtcZaadrtcfVzcDJbA דניאל אהביאל
-# unverified
-UCk7W2AIbx4BU7WUcC0h6W3g יצי באלד
 UCty1R_iPkjwXOkn-iJ5B_bg משה יס (Uncle Moishy)
 UCUU0EZqjbr9asGqLmDcYxGg שלמה כץ
 UCCllPh_Fl1sSUsfNOqFvTrw אתי אנקרי
 UCjgCYlDrW4KfazEah3uT5cA עקיבא תורג'מן
 UCBuANEKz4hsrNRq9ZARCrPQ נשמה קרליבך
-# unverified
-UCqdYHENRH70GHI-GEpodP7A מנחם טוקר
 UCmxMQoFYgTC8Y-wt0N-RdXQ ניסים סאאל
 UCuWt3OSGkEzOaKWNMIXeOOA עובדיה חממה
 UCqpRgs6SHBwsVzk8Vjn3X3A שמוליק ברגר
-# unverified
-UCqWtw2N-j4esfOD3c9auphA אוריאל דויטש
 UCxIGgBErcE_1xuqgtBGEA0w יונתן שחר
-# unverified
-UCKJr3mnLhe8-pZXgthEV9OQ ארי אטינגר
 UC4tIhTID-PqkcTh3eSsTpqg אברהם רוזנבלום
 UC2qqoD_WJYJzfDh1LdFuZiw ברל פיידן
 UCkatCkgIu6EcCKSelL9Lrrg אלי מילר
 UC0x-EPyzVsBm5hZiQDzM6QQ איציק אורלב
-# unverified
-UCgbO3aQ3X-DTJKbv1R-O5OA פיני בראון
 UCptIOBgOlMrgp9lLdDg0lLQ שי וינר
 UCgmXELzW7itPEosdK5zVSiA יניב מדר
 UCvNeCYWmsq8VyeHNuI4ZMWw יהודה כץ
@@ -502,8 +420,6 @@ UCZHj5E70NkSJPDEs_9YCNPg אהרן סיטבון
 UCU0doaED2bNOhEeg4ra__Ug ארי פרייזר
 UCAFEEj8dBecxvsz4wQdi9mA אריה לייב הורוויץ
 UC8p1USV4uZ4Az7Df5qqoisg חיים ישכיל
-# unverified
-UCacQaMhDJ2nRRkIs2BgzyGQ חנניה סונדרס
 UCVLD9zjzPpscbEhkGTth7ZQ דני אבידני
 UCojTmJXC9Fi3SptGgM-jB_A איתן פרייליך
 UCX9orMgpeou-8uofDxIMRbQ אלחנן שטיינמץ
@@ -511,34 +427,16 @@ UCvJCPQJWlRlJXsEfT7Hfb5Q אליקם בוטה
 UCyHrItU22PTC5Vj2Z2jdqTg גדי פיינגולד
 UCsOe7nSB_hMHSiYzt5on0bQ חיים אלטר
 UC5-ApPEQbXGc7qVOwXAfv-Q איצי וולדנר
-# unverified
-UCsK9_tCZH-uUiElNLVn2qeA יונתן סטל
 UCsntFAz6hGnWbMxg1Yr9m-A מאיר ברוק
 UCmH_Atbuf4ddHRimwF3zL6w מנחם לוי
 UCUStf7mkgIYsjwuxH86v2NA מנדי סופר
-# unverified
-UCq-ZFxL4DnymVfuMfsuevSA מני הולנדר
-# unverified
-UCE0811rUdECjlw6T96n-ekA משה קאהן
 UCC7aB4f90uXB9APaam4MEjQ משה לאופר
-# unverified
-UC5nj3yAVhQdR2MbcNTrRVog משה ראובן שרדסקי
 UCZqC192ZUuB7QBQtjNLGRcQ ניצן חן רזאל
 UC3wyHkblnM4WDL3ICuBrcPw רונן שטרן
 UCu9gsBdnEyGz5B-eBI47ehg שיבי קלר
 UCeTn-B5SGvFFu3p7WvbKJXQ שילה בן הוד
-# unverified
-UC7NtCOx3jTpsgWlg0sTyjyA שלמה מושקין
-# unverified
-UC7KERgYBYVTX27kDAc9ARXQ שלומי אזריאל
 UCwzClD88XtsEf1ZE2mLO6Dw שמחה בירנהאק
-# unverified
-UCTIx3IinqGl8C5noDGvh54Q טוביה פרידמן
-# unverified
-UChrZFcMx8CPVtl83lAS190g צדוק גרינוולד
 UCZy7cyU5LRZBnxT8gKiSVPQ יחיאל לוק
-# unverified
-UC1VyC6vPeGGLkAij43dl7pw ישראל איבגי
 UCe6UHebhPMzr3Au-28qYoBw ישראל סוסנה
 UC8YSUssuDsfn0ABjB9Iv_yA יוחנן אורי
 UC-qT-tV1PQXhcTkolsUhtsg יוסי רוטנר
