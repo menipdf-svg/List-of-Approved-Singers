@@ -1,0 +1,3 @@
+# Blocked songs. One song per line: a YouTube Music link (share link) or the video ID, optionally followed by a title.
+# Example: https://music.youtube.com/watch?v=XXXXXXXXXXX song name
+# Lines starting with # are ignored.
