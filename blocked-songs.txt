@@ -1,3 +1,44 @@
 # Blocked songs. One song per line: a YouTube Music link (share link) or the video ID, optionally followed by a title.
 # Example: https://music.youtube.com/watch?v=XXXXXXXXXXX song name
 # Lines starting with # are ignored.
+
+# אביתר בנאי - שירים עד שנת 2000
+af3HQdvWKKs פתיחה
+88Fh39YtEHM יש לי סיכוי
+_eUdU7S4fiI הדוב והנחש
+EWYqAtI5qEI מתי נתנשק
+-cMCmVH8N9A מנגינה יקרה
+hfzxfZ3Ly3Y שן לידי
+Xz5e2hxdXgw שמח שבאת
+_EV7XMshpp0 שמתי לי פודרה
+v3TmfX6nIHI תיאטרון רוסי
+8hYc5Qx9DA8 אקדח
+IBbr5XWc40A כלום לא עצוב
+QM3nX8o1ceU אבות ובנים
+u_UsDWsMt1E תתחנני אליי
+lh6QanDduYM אמביציה
+WJNKRf-rjNU אמביציה (גרסת אמביציה)
+uXpvpUZ1gm0 בראשית
+jyjYCNP1Ky8 פקק (גרסה מוקדמת)
+RjwW5QCtnJ4 חלון - גרסת סינגל
+wL_jjFBCF5Q פתיחה
+rCECO5JH0Dw יש לי סיכוי
+X8tDofdNbuE הדוב והנחש
+3zCdIUeogU4 מתי נתנשק
+TzHDbcQs7C4 מנגינה יקרה
+jOudO7bnZys שן לידי
+7u2vNcORwOA שמח שבאת
+OIv_D4n-8M8 שמתי לי פודרה
+T6_CJnb5wvc תיאטרון רוסי
+4D4_Vz-HIko אקדח
+JshLfztkdJg כלום לא עצוב
+4NMslpY7znc אבות ובנים
+cd9QrDqD7Hw מתי נתנשק (הקלטות מוקדמות)
+u2hZFn2rjO0 תכף נתחבא (הקלטות מוקדמות)
+KeukPH-5Gls שן לידי (הקלטות מוקדמות)
+JFladLZw6cA בשנייה אחת (הקלטות מוקדמות)
+C9RHL4cSlaU שמח שבאת (הקלטות מוקדמות)
+L4mAK8nhDmo הדוב והנחש (הקלטות מוקדמות)
+2AKY6Tz8S7U כלום לא עצוב (הקלטות מוקדמות)
+zx2qZwTU8Cs מנגינה יקרה (הקלטות מוקדמות)
+7u0Jk2RdfoM שמתי לי פודרה (הקלטות מוקדמות)
